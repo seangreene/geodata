@@ -17,11 +17,19 @@ The repo holds the documentation and scripts. The data files themselves sit in e
 | `rivers/` | **NHDPlus HR rivers, lakes and river areas with stream order**, built by `rivers/rivers.py` for California and the Upper Colorado (see `rivers/README.md`) | ~910 MB |
 | `faults/` | USGS Quaternary faults (2020), SCEC Community Fault Model 7.0, USGS 2023 hazard-model fault sources | ~147 MB |
 | `boundaries/california/` | Statewide California outline used for clipping (committed) | <1 MB |
+| `boundaries/cities/` | Two California city layers of unrecorded origin | ~28 MB |
+| `calfire/county-boundaries/` | CAL FIRE county boundaries with islands, cnty19_1 | ~9 MB |
+| `calands/cpad/` | California Protected Areas Database, 2026a | ~180 MB |
+| `usfs/recreation-sites/` | USFS Region 5 recreation sites | ~11 MB |
+| `census/tiger/` | TIGER/Line counties, states, coastline, CA places, county subdivisions and roads | ~140 MB |
+| `naturalearth/` | Natural Earth 1:10m coastline, land and ocean | ~9 MB |
+| `usgs/tran/` | USGS National Transportation Dataset, California | ~880 MB |
+| `cartography/` | **Hand-cleaned linework for maps** (borders without coastlines, single freeways). Committed, since it can't be re-downloaded | ~42 MB |
 
 ## Conventions
 
 - **Downloads stay as they came.** Each dataset is stored in the format it was downloaded in.
-- **Anything derived is labeled and reproducible.** The one exception so far is the NLCD California clips, which `scripts/` can rebuild from the national files.
+- **Anything derived is labeled.** The NLCD California clips can be rebuilt with `scripts/`. Hand-made linework lives in `cartography/` and is committed to git.
 - **Every dataset has a README** with the source, version, download date and anything odd about it.
 - **Project-specific derivatives stay in their projects.** That covers study-area clips, reprojections and joins. Store them compressed, e.g. `gdal_translate -co COMPRESS=DEFLATE -co TILED=YES`. Uncompressed land-cover rasters run 30 to 100 times bigger than they need to be.
 

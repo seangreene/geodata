@@ -1,0 +1,67 @@
+Field,Value
+Title,California Protected Areas Database
+URL,california-protected-areas-database
+Description,"The California Protected Areas Database (CPAD) is a GIS database of lands that are owned in fee and protected for open space purposes by over 1,000 public agencies or non-profit organizations. It is the authoritative GIS database of parks and open space in California.
+
+CPAD is maintained and published by GreenInfo Network (www.greeninfo.org). GreenInfo Network publishes CPAD twice annually."
+Tags,"open space,parks,protected lands,public lands"
+Organization,California Protected Areas
+Publisher,"GreenInfo Network, www.greeninfo.org"
+Program,
+Homepage URL,http://www.calands.org
+Contact Name,GreenInfo Network
+Contact Email,cpad@calands.org
+Frequency,Semiannual
+License,cc-by
+Public Access Level,Public
+Limitations,
+Language,
+Temporal Coverage,
+Indicate Spatial Coverage,
+Spatial Coverage,
+Place Keywords,
+Bounding Coordinate,{}
+Purpose,
+Identification Information Citation,"{""edition"": ""CPAD 2026a"", ""geospatialDataPresentationForm"": """", ""onlineLinkage"": ["""", """"], ""originator"": [""GreenInfo Network"", """", """"], ""publicationDate"": ""June 2026"", ""title"": ""CPAD 2026a""}"
+Credit,"CPAD 2026a, GreenInfo Network"
+Progress,
+Maintenance and Update Frequency,
+Lineage Citation,"{""geospatialDataPresentationForm"": """", ""originator"": ["""", """", """"], ""publicationDate"": """", ""title"": """"}"
+Source Scale Denominator,
+Type of Source Media,
+Source Currentness Reference,
+Source Citation Abbreviation,
+Completeness Report,
+Attribute Accuracy Report,
+Use Constraints,
+Point of Contact,"{""contactOrganization"": """", ""contactPerson"": """", ""contactPosition"": """", ""email"": ["""", """"], ""telephone"": ["""", """"]}"
+Point of Contact Address,[]
+Metadata Contact,"{""contactOrganization"": """", ""contactPerson"": """", ""contactPosition"": """", ""email"": ["""", """"], ""telephone"": ["""", """"]}"
+Metadata Contact Address,[]
+Distributor Contact,"{""contactOrganization"": """", ""contactPerson"": """", ""contactPosition"": """", ""email"": ["""", """"], ""telephone"": ["""", """"]}"
+Distributor Contact Address,[]
+Distribution Liability,
+Time Period of Content,[]
+Beginning Time Period of Content,{}
+Ending Time Period of Content,{}
+Temporal Keywords,
+Currentness Reference,
+Native Dataset Environment,
+Description of Geographic Extent,
+Map Projection Name,
+Horizontal Datum Name,
+Stratum Keywords,
+Bounding Altitudes,{}
+Planar Coordinate Information,{}
+Taxonomic Keywords,
+Taxonomic System Citation,"{""originator"": ["""", """", """"]}"
+Identifier Contact,"{""contactOrganization"": """", ""contactPerson"": """", ""contactPosition"": """", ""email"": ["""", """"], ""telephone"": ["""", """"]}"
+Identifier Contact Address,[]
+Taxonomic System Identification Reference Citation,"{""originator"": ["""", """", """"]}"
+Vouchers Specimen,
+Vouchers Contact,"{""contactOrganization"": """", ""contactPerson"": """", ""contactPosition"": """", ""email"": ["""", """"], ""telephone"": ["""", """"]}"
+Vouchers Contact Address,[]
+Geologic Age,[]
+Beginning Geologic Age,[]
+Ending Geologic Age,[]
+Geologic Citation,"{""geospatialDataPresentationForm"": """", ""issue"": """", ""onlineLinkage"": ["""", """"], ""originator"": ["""", """", """"], ""publicationDate"": """", ""sername"": """", ""title"": """"}"
