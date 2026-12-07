@@ -25,3 +25,5 @@ Read a layer straight from the zip:
 import geopandas as gpd
 units = gpd.read_file("zip://../geodata/calands/cpad/data/cpad_2026a_release.zip!CPAD_2026a_Release/CPAD_2026a_Units.shp")
 ```
+
+CPAD has a parallel dataset called the [California Conservation Easement Database](https://data.cnra.ca.gov/dataset/california-conservation-easement-database), which covers protected areas owned in fee.
