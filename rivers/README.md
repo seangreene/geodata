@@ -72,3 +72,5 @@ https://prd-tnm.s3.amazonaws.com/index.html?prefix=StagedProducts/Hydrography/NH
 User guide: https://www.usgs.gov/national-hydrography/nhdplus-high-resolution
 
 Replaces the R scripts in `NHDPlusHR map` (nhdplusTools) and the Python scripts in `colorado-rivers`.
+
+Based on [Josh Banta's R tutorial on YouTube](https://www.youtube.com/watch?v=9kw9HHLP3Xc&ab_channel=JoshBanta). See the example [code](rivers/retreive and join NHDPlus Flowline and Waterbody data example code toy 6-16-22.R).
