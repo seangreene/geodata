@@ -1,0 +1,15 @@
+# NHDPlus HR regions (4-digit hydrologic units, "HU4") for places I map often.
+# Run `python rivers.py --list` to see these. Add a region by adding a block.
+# Find HU4 codes on the USGS map: https://apps.nationalmap.gov/downloader/ (Hydrography > NHDPlus HR)
+
+[california]
+description = "California, every HU4 that touches the state. Extends into NV, OR, AZ and Mexico; clip to ../boundaries/california if needed."
+hucs = ["1503", "1605", "1606", "1710", "1801", "1802", "1803", "1804", "1805", "1806", "1807", "1808", "1809", "1810"]
+
+[upper-colorado]
+description = "Upper Colorado River Basin (HU2 region 14): Colorado, Green, Gunnison, San Juan, etc., down to Lees Ferry."
+hucs = ["1401", "1402", "1403", "1404", "1405", "1406", "1407", "1408"]
+
+[lower-colorado]
+description = "Lower Colorado River Basin (HU2 region 15): Lees Ferry to Mexico, plus the Gila. Not built yet."
+hucs = ["1501", "1502", "1503", "1504", "1505", "1506", "1507", "1508"]

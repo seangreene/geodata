@@ -1,0 +1,8 @@
+# Data files live in each dataset's data/ folder and stay out of git.
+# The READMEs record where every file came from so it can be downloaded again.
+**/data/
+
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+*.aux.xml

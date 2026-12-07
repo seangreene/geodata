@@ -1,0 +1,61 @@
+HABITAT TYPE,PRIMARY SPECIES REFERENCED IN TEXT,habitat,id,WHR1,WHR1_TYPE
+Subalpine Conifer (SCN),"Engelmann Spruce, Subalpine Fir, Mountain Hemlock",Tree,tdh,SCN,Subalpine Conifer 
+Red Fir (RFR),"Red Fir, White Fir, Lodgepole Pine",Tree,tdh,RFR,Red Fir 
+Lodgepole Pine (LPN),"Lodgepole Pine, Aspen, Mountain Hemlock",Tree,tdh,LPN,Lodgepole Pine 
+Sierran Mixed Conifer (SMC),"Douglas Fir, Ponderosa Pine, White Fir New! updated description of range",Tree,tdh,SMC,Sierran Mixed Conifer 
+White Fir (WFR),"White Fir, Douglas Fir, Sugar Pine New! corrected range map",Tree,tdh,WFR,White Fir 
+Klamath Mixed Conifer (KMC),"White Fir, Douglas-Fir, Ponderosa Pine New! updated description",Tree,tdh,KMC,Klamath Mixed Conifer 
+Douglas Fir (DFR),"Douglas Fir, Tanoak, Ponderosa Pine",Tree,tdh,DFR,Douglas Fir 
+Jeffrey Pine (JPN),"Jeffrey Pine, Ponderosa Pine, Sugar Pine",Tree,tdh,JPN,Jeffrey Pine 
+Ponderosa Pine (PPN),"Ponderosa Pine, Jeffrey Pine, Douglas Fir",Tree,tdh,PPN,Ponderosa Pine 
+Eastside Pine (EPN),"Ponderosa Pine, Jeffrey Pine, White Fir",Tree,tdh,EPN,Eastside Pine 
+Redwood (RDW),"Redwood, Grand Fir, Sitka Spruce",Tree,tdh,RDW,Redwood 
+Pinyon-Juniper (PJN),"Pinyon Species, Juniper Species, Mountain Mahogany Species",Tree,tdh,PJN,Pinyon-Juniper 
+Juniper (JUN),"Juniper Species, White Fir, Jeffrey Pine",Tree,tdh,JUN,Juniper 
+Aspen (ASP),"Aspen, Willows, Alders",Tree,tdh,ASP,Aspen 
+Closed-Cone Pine-Cypress (CPC),"Sargent Cypress, Monterey Cypress, Monterey Pine",Tree,tdh,CPC,Closed-Cone Pine-Cypress 
+Montane Hardwood-Conifer (MHC),"Ponderosa Pine, Incense Cedar, California Black Oak",Tree,tdh,MHC,Montane Hardwood-Conifer 
+Montane Hardwood (MHW),"Canyon Live Oak, California Black Oak, Oregon White Oak",Tree,tdh,MHW,Montane Hardwood 
+Blue Oak Woodland (BOW),"Blue Oak, Interior Live Oak, California Buckeye",Tree,tdh,BOW,Blue Oak Woodland 
+Valley Oak Woodland (VOW),"Valley Oak, California Walnut, California Sycamore",Tree,tdh,VOW,Valley Oak Woodland 
+Coastal Oak Woodland (COW),"Coast Live Oak, Engelmann Oak, Island Oak  New! updated description of dominants",Tree,tdh,COW,Coastal Oak Woodland 
+Blue Oak-Foothill Pine (BOP),"Foothill Pine, Blue Oak, Interior Live Oak",Tree,tdh,BOP,Blue Oak-Foothill Pine 
+Eucalyptus (EUC),"Blue Gum, Red Gum",Tree,tdh,EUC,Eucalyptus 
+Montane Riparian (MRI),"Black Cottonwood, Bigleaf Maple, White Alder",Tree,tdh,MRI,Montane Riparian 
+Valley Foothill Riparian (VRI),"Cottonwood, Sycamore, Valley Oak",Tree,tdh,VRI,Valley Foothill Riparian 
+Desert Riparian (DRI),"Tamarisk, Mesquite, Fremont Cottonwood",Tree,tdh,DRI,Desert Riparian 
+Palm Oasis (POS),"Fan Palm, Velvet Ash, California Sycamore",Tree,tdh,POS,Palm Oasis 
+Joshua Tree (JST),"Joshua Tree, Juniper Species, Mojave Yucca",Tree,tdh,JST,Joshua Tree 
+Alpine Dwarf-Shrub (ADS),"Oceanspray, Greene Goldenweed, Mountain Heather",Shrub,sdh,ADS,Alpine Dwarf-Shrub 
+Low Sage (LSG),"Low Sagebrush, Black Sagebrush, Rabbitbrush Species",Shrub,sdh,LSG,Low Sage 
+Bitterbrush (BBR),"Bitterbrush Species, Big Sagebrush, Rubber Rabbitbrush",Shrub,sdh,BBR,Bitterbrush 
+Sagebrush (SGB),"Sagebrush Species, Rabbitbrush Species, Horsebrush",Shrub,sdh,SGB,Sagebrush 
+Montane Chaparral (MCP),"Ceanothus Species, Manzanita Species, Bitter Cherry",Shrub,sdh,MCP,Montane Chaparral 
+Mixed Chaparral (MCH),"Scrub Oak, Ceanothus Species, Manzanita Species",Shrub,sdh,MCH,Mixed Chaparral 
+Chamise-Redshank Chaparral (CRC),"Chamise, Redshank, Ceanothus Species",Shrub,sdh,CRC,Chamise-Redshank Chaparral 
+Coastal Scrub (CSC),"Coyotebush, California Buckwheat, Sage Species",Shrub,sdh,CSC,Coastal Scrub 
+Desert Succulent Shrub (DSS),"Octillo, Mojave Yucca, Desert Agave",Shrub,sdh,DSS,Desert Succulent Shrub 
+Desert Wash (DSW),"Paloverde Species, Desert Ironwood, Mesquite",Shrub,sdh,DSW,Desert Wash 
+Desert Scrub (DSC),"Creosotebush, Catclaw Acacia, Desert Agave",Shrub,sdh,DSC,Desert Scrub 
+Alkali Desert Scrub (ASC),"Allscale, Saltbush Species, Shadscale",Shrub,sdh,ASC,Alkali Desert Scrub 
+Annual Grassland (AGS),"Wild Oats, Soft Chess, Brome Species  New! updated range map and description of range",Herbaceous,hdh,AGS,Annual Grassland 
+Perennial Grassland (PGS),"California Oatgrass, Hairgrass, Sweet Vernalgrass  New! updated range map and description of range",Herbaceous,hdh,PGS,Perennial Grassland 
+Wet Meadow (WTM),"Sedge Species, Rush Species, Tufted Hairgrass",Herbaceous,hdh,WTM,Wet Meadow 
+Fresh Emergent Wetland (FEW),"Cattail, Bulrush, Redroot Nutgrass",Herbaceous,hdh,FEW,Fresh Emergent Wetland 
+Saline Emergent Wetland (SEW),"Cordgrass, Pickleweed, Bulrush",Herbaceous,hdh,SEW,Saline Emergent Wetland 
+Pasture (PAS),"Bermuda Grass, Ryegrass, Tall Fescue",Herbaceous,hdh,PAS,Pasture 
+Riverine (RIV),"Water Moss, Algae, Duckweed",Aquatic,ah,RIV,Riverine 
+Lacustrine (LAC),"Plankton, Duckweed, Water Lilies",Aquatic,ah,LAC,Lacustrine 
+Estuarine (EST),"Plankton, Algae, Eel Grass",Aquatic,ah,EST,Estuarine 
+Marine (MAR),"Plankton, Algae, Kelp",Aquatic,ah,MAR,Marine 
+Cropland (CRP),"Tomatoes, Corn, Wheat  ** Replaced by DGR, IGR, IRH, IRF, RIC **",Developed,dh,CRP,Cropland 
+Dryland Grain Crops (DGR),"Cereal Rye, Barley, Wheat",Developed,dh,DGR,Dryland Grain Crops 
+Irrigated Grain Crops (IGR),"Corn, Dry Beans, Safflower",Developed,dh,IGR,Irrigated Grain Crops 
+Irrigated Hayfield (IRH),"Alfalfa, Hay",Developed,dh,IRH,Irrigated Hayfield 
+Irrigated Row and Field Crops (IRF),"Tomatoes, Cotton, Lettuce",Developed,dh,IRF,Irrigated Row and Field Crops 
+Rice (RIC),Rice,Developed,dh,RIC,Rice 
+Orchard - Vineyard (OVN),"Apples, Oranges, Grapes  ** Replaced by DOR, EOR, VIN **",Developed,dh,OVN,Orchard - Vineyard 
+Deciduous Orchard (DOR),"Almonds, Walnuts, Peaches",Developed,dh,DOR,Deciduous Orchard 
+Evergreen Orchard (EOR),"Oranges, Avocados, Lemons",Developed,dh,EOR,Evergreen Orchard 
+Vineyard (VIN),"Grapes, Kiwi Fruit, Boysenberries",Developed,dh,VIN,Vineyard 
+Urban (URB),"Grass Lawns, Ornamental Trees, Hedges",Developed,dh,URB,Urban 
