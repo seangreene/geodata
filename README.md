@@ -17,6 +17,7 @@ The repo holds the documentation and scripts. The data files themselves sit in e
 | `rivers/` | **NHDPlus HR rivers, lakes and river areas with stream order**, built by `rivers/rivers.py` for California and the Upper Colorado (see `rivers/README.md`) | ~910 MB |
 | `faults/` | USGS Quaternary faults (2020), SCEC Community Fault Model 7.0, USGS 2023 hazard-model fault sources | ~147 MB |
 | `boundaries/california/` | Statewide California outline used for clipping (committed) | <1 MB |
+| `mapping-la/` | L.A. Times Mapping L.A. neighborhoods (v6) and the 19 regions made from them | ~2 MB |
 | `boundaries/cities/` | Two California city layers of unrecorded origin | ~28 MB |
 | `calfire/county-boundaries/` | CAL FIRE county boundaries with islands, cnty19_1 | ~9 MB |
 | `calands/cpad/` | California Protected Areas Database, 2026a | ~180 MB |
